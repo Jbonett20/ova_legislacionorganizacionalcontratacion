@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OVA - ESING - LEGISLACIÓN ORGANIZACIONAL Y CONTRATACIÓN</title>
+    <link rel="icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intro.js@7.2.0/minified/introjs.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="./assets/dist/sass/animate.min.css">
+    <!-- Enlace de Font Awesome para los íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <!-- Logo como imagen -->
+        <div class="logo">
+            <img src="img/LogoHeader.png" alt="Logo" class="logo-img">
+        </div>
+        <div>
+            <p style="margin-top: 2%;font-size: 18px;">OVA: LEGISLACIÓN ORGANIZACIONAL Y CONTRATACIÓN</p>
+        </div>
+        <div>
+            <p style="margin-top: 2%;" id="NameUsr">BIENVENIDO</p>
+        </div>
+        <div class="logo_salir">
+            <!--   <img  src="assets/dist/images/usuario.png" alt="Usuario en Dimar Blackboard"> -->
+            <button class="boton" id="recursos-btn" style="min-width: 65px;" data-step="5"
+                data-intro="<p>Haz clic aquí para explorar más contenido útil.</p>
+                        <img src='assets/dist/images/PersonajeMaculino_Completo.png' alt='Recursos' style='width: 20%; text-align: center; border-radius: 5px;margin-left:50%'>">
+                Recursos
+            </button>
+            <button class="salir boton" id="SalirBtn" style="min-width: 65px;">Salir</button>
+        </div>
+
+    </header>
+
+    <div class="main-content">
+        <div class="modulos">
+            <div class="modulo module" id="mod1" data-step="1"
+                data-intro="En esta parte encontrará el progreso de cada uno de los modulos de acuerdo con la diapositiva en la que estes
+            <img src='assets/dist/images/PersonajeMaculino_Completo.png' alt='Recursos' style='width: 20%; text-align: center; border-radius: 5px;margin-left:50%'>">
+                <div class="porcentaje-esfera" id="module_1">0%</div>
+                <p>Modulo 1</p>
+            </div>
+            <div class="modulo" id="mod2">
+                <div class="porcentaje-esfera2">0%</div>
+                <p>Modulo 2</p>
+            </div>
+            <div class="barra-lateral" data-step="2"
+                data-intro="Por otro lado aqui podras encontrar el progreso general del curso
+              <img src='assets/dist/images/PersonajeMaculino_Completo.png' alt='Recursos' style='width: 20%; text-align: center; border-radius: 5px;margin-left:50%'>">
+                <div class="progreso">
+                    <div class="barra-llena avanceTotal">0%</div>
+
+                </div>
+                <p>Progreso Total</p>
+            </div>
+        </div>
+        <input type="hidden" name="finalizado" id="finalizado" value="NO">
+        <div class="class modulo1">
+            <div class="contenido">
+
+
+                <div class="info" id="conten_modulo1">
+                    <!-- Módulo 1 -->
+                    <div id="module_1" class="modul">
+                        <!-- Diapositiva 1 -->
+                        <div class="slide animate__animated animate__backInDown" id="con_mod_1_1">
+                            <h2 class="titulo">Contrato de Trabajo</h2>
+                            <h4>Definiciones y términos de la legislación laboral.</h4>
+                            <p style="text-align: justify; font-size: 18px; padding: 2%;">
+                                <strong>Entidades estatales:</strong> La Nación, las regiones, los departamentos, las
+                                provincias, el Distrito Capital y los distritos especiales, las áreas metropolitanas,
+                                las asociaciones de municipios, los territorios indígenas y los municipios; los
+                                establecimientos públicos, las empresas industriales y comerciales del Estado, las
+                                sociedades de economía mixta en las que el Estado tenga participación superior al
+                                cincuenta por ciento (50%), así como las entidades descentralizadas indirectas y las
+                                demás personas jurídicas en las que exista dicha participación pública mayoritaria,
+                                cualquiera sea la denominación que ellas adopten, en todos los órdenes y niveles.
+                                El Senado de la República, la Cámara de Representantes, el Consejo Superior de la
+                                Judicatura, la Fiscalía General de la Nación, la Contraloría General de la República,
+                                las contralorías departamentales, distritales y municipales, la Procuraduría General de
+                                la Nación, la registraría Nacional del Estado Civil, los ministerios, los departamentos
+                                administrativos, las superintendencias, las unidades administrativas especiales y, en
+                                general, los organismos o dependencias del Estado a los que la ley otorgue capacidad
+                                para celebrar contratos.
+                            </p>
+                            <div style="text-align: center; padding: 2%;">
+                                <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/contrato.jpg">
+                            </div>
+                        </div>
+
+                        <!-- Diapositiva 2 -->
+                        <div class="slide animate__animated animate__backInLeft" id="con_mod_1_2"
+                            style="align-items: flex-start; gap: 20px; padding: 2%; display:none;">
+                            <h2 class="titulo">Contrato de Trabajo</h2>
+                            <p style="text-align: justify; font-size: 18px; padding: 1%;">
+                                <strong>Consorcio:</strong> Cuando dos o más personas en forma conjunta presentan una
+                                misma propuesta para la adjudicación, celebración y ejecución de un contrato,
+                                respondiendo solidariamente de todas y cada una de las obligaciones derivadas de la
+                                propuesta y del contrato. En consecuencia, las actuaciones, hechos y omisiones que se
+                                presenten en desarrollo de la propuesta y del contrato, afectarán a todos los miembros
+                                que lo conforman.
+                                <br>
+                                <strong>Unión Temporal:</strong> Consorcio. Cuando dos o más personas en forma conjunta
+                                presentan una misma propuesta para la adjudicación, celebración y ejecución de un
+                                contrato, respondiendo solidariamente de todas y cada una de las obligaciones derivadas
+                                de la propuesta y del contrato. En consecuencia, las actuaciones, hechos y omisiones que
+                                se presenten en desarrollo de la propuesta y del contrato, afectarán a todos los
+                                miembros que lo conforman. Unión Temporal. Cuando dos o más personas en forma conjunta
+                                presentan una misma propuesta para la adjudicación, celebración y ejecución de un
+                                contrato, respondiendo solidariamente por el cumplimiento total de la propuesta y del
+                                objeto contratado, pero las sanciones por el incumplimiento de las obligaciones
+                                derivadas de la propuesta y del contrato se impondrán de acuerdo con la participación en
+                                la ejecución de cada uno de los miembros de la unión temporal.
+                            </p>
+                            <div style="text-align: center;">
+                                <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/contrato2.jpg">
+                            </div>
+                        </div>
+
+                        <!-- Diapositiva 3 -->
+                        <div class="slide animate__animated animate__zoomInDown" id="con_mod_1_3"
+                            style="align-items: flex-start; gap: 20px; padding: 2%; display:none;">
+                            <h2 class="titulo">Contrato de Trabajo</h2>
+                            <h3>Fin del módulo</h3>
+                            <div style="text-align: center; padding: 1%;">
+                                <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                    src="assets/dist/images/contrato 3.jpg">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Botones de navegación -->
+                    <div class="nav-buttons">
+                        <button class="nav-button back" onclick="cambiarDiapositiva('module_1', -1)" data-step="3"
+                            data-intro="Cuenta con botones para interactuar con las diapostivas, Regresa al paso anterior para revisar.
+                        <img src='assets/dist/images/PersonajeMaculino_Completo.png' alt='Recursos' style='width: 20%; text-align: center; border-radius: 5px;margin-left:50%'>">Anterior</button>
+                        <button id="siguente1" class="nav-button next" onclick="cambiarDiapositiva('module_1', 1)"
+                            data-step="4"
+                            data-intro="Continúa al siguiente paso para avanzar.
+                            <img src='assets/dist/images/PersonajeMaculino_Completo.png' alt='Recursos' style='width: 20%; text-align: center; border-radius: 5px;margin-left:50%'>">Siguiente</button>
+                        <button id="modulo2" class="nav-button next" onclick="iniciarModulo2('module_2', 1)"
+                            style="display:none;">Modulo 2</button>
+
+                    </div>
+                </div>
+
+                <div class="info" id="conten_modulo2" style="display:none;">
+                    <!-- Módulo 1 -->
+                    <div id="module_2" class="modul">
+                        <!-- Diapositiva 1 -->
+
+                        <div id="con_mod_2_1">
+                            <h2>Régimen especial para los trabajadores de la Construcción.</h2>
+
+                            <div class="col-md-12" style="text-align:center;">
+                                <p class="animate__animated animate__fadeInUp"
+                                    style="text-align: justify; font-size: 18px; padding: 2%">
+                                    <strong>¿Quiénes se consideran Trabajadores de la construcción?</strong>
+                                    Las personas que se dedican a obras y actividades que tienen por objeto construir
+                                    cualquier clase de casa o edificios y a otras inherentes a esa actividad.
+                                </p>
+                                <!--  <div class="animated wobble" style="animation-duration: 10s;">
+                                        <img style="width: 300px;" src="assets/dist/images/tra_const.jpg" alt="">
+                                    </div>
+     -->
+                            </div>
+                            <div class="col-md-12" style="text-align:center;">
+                                <p class="animate__animated animate__fadeInUp" style=" font-size: 18px; ">
+                                    <strong>Quiénes no se consideran trabajadores
+                                        de la construcción.
+                                    </strong>
+                                    Las personas que en su calidad de arquitectos o ingenieros, o interventores dirijan
+                                    técnicamente, asesoren o controlen la ejecución simplemente material de aquellas
+                                    obras.
+                                    <strong>Por regla general el término del contrato de trabajo de este tipo de
+                                        empleados es el de la duración de la obra.</strong>
+                                </p>
+                                <div class="animate__animated animate__fadeInUp">
+                                    <img style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;"
+                                        src="assets/dist/images/tra_const-2.jpg.png" alt="">
+                                </div>
+
+                            </div>
+                        </div>
+                        <!-- Diapositiva 2 -->
+                        <div id="con_mod_2_2" style="display:none;">
+                            <h2 class="animate__animated animate__fadeInUp">Régimen especial para los trabajadores de la
+                                Construcción.</h2>
+                            <h3 class="titulo animate__animated animate__fadeInUp">Consultar Artículos 309 a 313 del CST
+                            </h3>
+                            <p class="animate__animated animate__bounceInLeft"
+                                style="text-align: justify; font-size: 18px; padding: 2%">
+                                Se entiende por obras o actividades de construcción las que tienen por objeto construir
+                                cualquier clase de casas o edificios y las inherentes a esa construcción, excepto su
+                                conservación o reparación;
+                                y por valor de la obra o actividad, el valor de su presupuesto o de su costo total
+                                estimado pericialmente.
+                            </p>
+
+                            <div class="col-md-4 animate__animated animate__zoomIn"
+                                style="animation-duration: 1.5s; text-align:center;">
+                                <img class="" src="assets/dist/images/art_1.jpg"
+                                    style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;">
+                            </div>
+                        </div>
+
+                        <!-- Diapositiva 3 -->
+                        <div id="con_mod_2_3" style="display:none;">
+                            <h2 class="animate__animated animate__fadeInUp">Régimen especial para los trabajadores de la
+                                Construcción.</h2>
+                            <h3 class="titulo animate__animated animate__fadeInUp">¿Qué son las prestaciones sociales?
+                            </h3>
+                            <p class="animate__animated animate__bounceInLeft"
+                                style="text-align: justify; font-size: 18px; padding: 2%">
+                                Los dineros o pagos adicionales al salario que el empleador debe reconocer al trabajador
+                                vinculado mediante Contrato de trabajo por sus servicios prestados.
+                                El auxilio de cesantías se liquida a razón de 3 días de salario por cada mes completo de
+                                servicios, siempre que se labore cuando menos un mes.
+                                Ejemplo: un empleado de la construcción que trabajó en una obra durante dos (2) meses,
+                                con un jornal de $30.000, incluido el auxilio de transporte, le corresponde una cesantía
+                                de $180.000 liquidada así:
+                                Tiempo de servicio 60 días; salario base $30.000
+                                6 Días de Cesantía x $30.000 = $180.000
+
+                                <strong>Porcentajes de prestaciones sociales </strong>
+                                Las prestaciones sociales se liquidan a partir del salario que el trabajador devenga,
+                                sobre éste se aplican los porcentajes de cada prestación social.
+                                <li>PRIMA DE SERVICIOS: 8.33%</li>
+                                <li>CESANTÍAS: 8.33%</li>
+                                <li>INTERESES SOBRE CESANTÍAS: 12%</li>
+                                <li>VACACIONES: 4.17%</li>
+                            </p>
+
+                            <div class="col-md-4 animate__animated animate__fadeInUp" style=" text-align:center;">
+                                <img src="assets/dist/images/prestaiones_1.jpg" alt=""
+                                    style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;">
+                            </div>
+                        </div>
+
+                        <!-- diapositiva 4 -->
+                        <div id="con_mod_2_4" style="display:none;">
+                            <h2 class="animate__animated animate__bounceInLeft">Régimen especial para los trabajadores de la
+                                Construcción.</h2>
+                            <h3 class="titulo animate__animated animate__bounceInLeft">Prestaciones Sociales</h3>
+                            <p class="animate__animated animate__slideInLeft"
+                                style="text-align: justify; font-size: 18px; padding-left: 2%">
+                                <strong>Base para liquidar las prestaciones sociales.</strong>
+                                Para liquidar las prestaciones sociales se toman en cuenta todos los conceptos que
+                                devengue el trabajador, como, por ejemplo:
+                                Horas extras. 2. Recargos nocturnos. 3. Trabajo dominical y festivo. 4. Auxilio de
+                                transporte. 5.Comisiones.
+
+                                <strong>Porcentaje de Aportes Parafiscales</strong>
+                            </p>
+
+                            <div class="col-md-4 animate__animated animate__bounceInLeft" style=" text-align:center;">
+                                <img src="assets/dist/images/tabla_1.png" alt=""
+                                    style="width: 80%; max-width: 250px; height: auto; border-radius: 5px;">
+                            </div>
+                        </div>
+
+                        <!-- diapositiva 5 -->
+                        <div id="con_mod_2_5" style="display:none;">
+                            <h2 class="animate__animated animate__fadeInUp">Régimen especial para los trabajadores de la
+                                Construcción.</h2>
+                            <h3 class="titulo animate__animated animate__fadeInUp">Prestaciones Sociales</h3>
+
+                            <p class="animate__animated animate__zoomIn"
+                                style="text-align: justify; font-size: 18px; padding-left: 2%">
+                                <strong>Porcentaje de Aportes Parafiscales</strong>
+                                Los aportes parafiscales son una contribución obligatoria que el empleador y algunas
+                                empresas deben realizar y que tiene como finalidad financiar las actividades
+                                sociales que se encarga de prestar el Estado por intermedio de estas organizaciones.
+                            </p>
+                            <div class="col-md-4 animate__animated animate__fadeInRight" style="text-align:center;">
+                                <img class="animate__animated animate__bounceInUp" src="assets/dist/images/tabla_2.png"
+                                    alt="" style="width: 80%; max-width: 250px; height: auto; border-radius: 5px;">
+                            </div>
+                        </div>
+
+                        <!-- diapositiva 6 -->
+                        <div id="con_mod_2_6" style="display:none;">
+                            <h2 class="animate__animated animate__fadeInUp">Exoneración de aportes parafiscales.</h2>
+                            <h3 class="titulo animate__animated animate__fadeInUp">EXONERACIÓN DE APORTES PARAFISCALES Y
+                                SEGURIDAD SOCIAL</h3>
+
+                            <p class="animate__animated animate__flipInX"
+                                style="text-align: justify; font-size: 18px; padding: 2%">
+                                Toda persona natural o jurídica que contrate empleados debe pagar aportes parafiscales y
+                                seguridad social, teniendo una exoneración parcial sobre esos conceptos.
+
+                                La exención o exoneración del pago de aportes a seguridad social y parafiscales aplica
+                                para algunas empresas y personas naturales, y respecto a determinados empleados, por lo
+                                que la excepción no es total sino apenas parcial.
+
+                                Si en una empresa los trabajadores contratados devengan menos de 10 salarios mínimos
+                                mensuales legales vigentes (SMMLV), la empresa estará exonerada de realizar aportes
+                                parafiscales referentes al SENA y al ICBF.
+                            </p>
+                            <div class="col-md-4 animate__animated animate__fadeInLeft" style=" text-align:center;">
+                                <img class="animate__animated animate__bounceInLeft" src="assets/dist/images/folder.gif"
+                                    alt="" style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;">
+                            </div>
+                        </div>
+
+                        <!-- diapositiva 7 -->
+                        <div id="con_mod_2_7" style="display:none;">
+                            <h2 class="animate__animated animate__fadeInUp">Exoneración de aportes parafiscales.</h2>
+                            <h3 class="titulo animate__animated animate__fadeInUp">EXONERACIÓN DE APORTES PARAFISCALES Y
+                                SEGURIDAD SOCIAL</h3>
+
+                            <div class="col-md-4 animate__animated animate__fadeInRight" style=" text-align:center;">
+                                <img class="animate__animated animate__shakeX" src="assets/dist/images/exoneracion.png"
+                                    alt="" style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;">
+                            </div>
+                        </div>
+
+
+                        <!-- diapositiva 8 -->
+                        <div id="con_mod_2_8" style="display:none;">
+                            <h2 class="animate__animated animate__fadeInUp">Exoneración de aportes parafiscales.</h2>
+                            <h3 class="titulo animate__animated animate__fadeInDown">EXONERACIÓN DE APORTES PARAFISCALES
+                                Y SEGURIDAD SOCIAL</h3>
+                            <p class="animate__animated animate__fadeInLeft"
+                                style="text-align: justify; font-size: 18px; padding: 2%">
+                                Estarán exoneradas del pago de los aportes parafiscales a favor del Servicio Nacional
+                                del Aprendizaje (SENA), del Instituto Colombiano de Bienestar Familiar (ICBF) y las
+                                cotizaciones al Régimen
+                                Contributivo de Salud, las sociedades y personas jurídicas y asimiladas contribuyentes
+                                declarantes del impuesto
+                                sobre la renta y complementarios, correspondientes a los trabajadores que devenguen,
+                                individualmente
+                                considerados, menos de diez (10) salarios mínimos mensuales legales vigentes.
+
+                                Es decir que la exoneración aplica
+                                únicamente respecto a los trabajadores
+                                que devenguen menos de 10 salarios mínimos.
+                            </p>
+                            <div class="col-md-4 animate__animated animate__zoomIn" style=" text-align:center;">
+                                <img class="animate__animated animate__flipInY" src="assets/dist/images/exo_2.jpg"
+                                    alt="" style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;">
+                            </div>
+                        </div>
+
+                        <!-- diapositiva 9 -->
+                        <div id="con_mod_2_9" style="display:none;">
+                            <h2 class="animate__animated animate__fadeInUp">Exoneración de aportes parafiscales.</h2>
+                            <h3 class="titulo animate__animated animate__fadeInRight">EXONERACIÓN DE APORTES
+                                PARAFISCALES Y SEGURIDAD SOCIAL</h3>
+                            <p class="animate__animated animate__lightSpeedIn"
+                                style="text-align: justify; font-size: 18px; padding: 2%">
+                                <strong>Entidades Exoneradas de aportes parafiscales.</strong>
+                                Las cooperativas, cualquiera sea su forma, están exoneradas de los aportes parafiscales
+                                y de salud en los términos del artículo 114-1 del estatuto tributario.
+                            </p>
+                            <p class="animate__animated animate__lightSpeedIn"
+                                style="text-align: justify; font-size: 18px; padding: 2%">
+                                <strong>Contribuyentes del régimen especial. Cajas de compensación familiar.</strong>
+                            </p>
+                            <div class="col-md-4 animate__animated animate__fadeInUp" style=" text-align:center;">
+                                <img class="animate__animated animate__bounceIn" src="assets/dist/images/exo_3.jpg"
+                                    alt="" style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;">
+                            </div>
+                        </div>
+
+                        <!-- diapositiva 10 -->
+                        <div id="con_mod_2_10" style="display:none;">
+                            <h2 class="animate__animated animate__fadeInUp">Exoneración de aportes parafiscales.</h2>
+                            <h3 class="titulo animate__animated animate__fadeInLeft">EXONERACIÓN DE APORTES PARAFISCALES
+                                Y SEGURIDAD SOCIAL</h3>
+                            <p class="animate__animated animate__slideInRight"
+                                style="text-align: justify; font-size: 18px; padding: 2%">
+                                <strong>Personas jurídicas que no están exoneradas del pago de aportes parafiscales y de
+                                    salud.</strong>
+                                Las siguientes personas jurídicas no están exoneradas de los pagos de aportes a
+                                seguridad social y parafiscales:
+                            </p>
+                            <p class="animate__animated animate__slideInRight"
+                                style="text-align: justify; font-size: 18px;">
+                                <strong>Personas Naturales exoneradas
+                                    de aportes parafiscales y salud.
+                                </strong>
+                                Entidades Exoneradas de aportes parafiscales
+
+                                Las cooperativas, cualquiera sea su forma, están exoneradas de los aportes parafiscales
+                                y de salud en los términos del artículo 114-1 del estatuto tributario.
+
+                                Personas Naturales exoneradas
+                                de aportes parafiscales y salud.
+
+                                «Así mismo las personas naturales empleadoras estarán exoneradas de la obligación de
+                                pago de los aportes parafiscales al SENA, al ICBF y al Sistema de Seguridad Social en
+                                Salud por los empleados que devenguen menos de diez (10) salarios mínimos legales
+                                mensuales vigentes. Lo anterior no aplicará para personas naturales que empleen menos de
+                                dos trabajadores, los cuales seguirán obligados a efectuar los aportes de que trata este
+                                inciso.»
+                            </p>
+                            <div class="col-md-4 animate__animated animate__zoomIn" style=" text-align:center;">
+                                <img class="animate__animated animate__fadeInLeft" src="assets/dist/images/exo_3.jpg"
+                                    alt="" style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;">
+                            </div>
+                        </div>
+
+                        <!-- diapositiva 11 -->
+                        <div id="con_mod_2_11" style="display:none;">
+                            <h2 class="animate__animated animate__fadeInUp">Exoneración de aportes parafiscales.</h2>
+                            <h3 class="titulo animate__animated animate__fadeInRight">EXONERACIÓN DE APORTES
+                                PARAFISCALES Y SEGURIDAD SOCIAL</h3>
+                            <p class="animate__animated animate__zoomIn"
+                                style="text-align: justify; font-size: 18px; padding: 2%">
+                                <strong>Personas Naturales exoneradas de aportes parafiscales Y salud.</strong>
+                                Igual que las personas jurídicas: la exoneración aplica respecto a los trabajadores que
+                                devenguen menos de dos salarios mínimos.
+
+                                Otro requisito esencial, es la cantidad de trabajadores que tenga la persona natural; si
+                                tiene solo uno, como la empleada del servicio doméstico, no le aplica la exoneración.
+
+                                Es importante señalar que la exoneración de aportes en la persona natural aplica
+                                respecto a sus trabajadores, y no sobre ellos mismos, de suerte que la persona natural
+                                debe realizar el pago completo de los aportes que le corresponda hacer a su nombre.
+                            </p>
+                            <div class="col-md-4 animate__animated animate__shakeY" style="text-align:center;">
+                                <img class="animate__animated animate__zoomIn" src="assets/dist/images/chulo.jpg" alt=""
+                                    style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;">
+                            </div>
+                        </div>
+
+
+                        <!-- diapositiva 12 -->
+                        <div id="con_mod_2_12" style="display:none;">
+                            <h2 class="animate__animated animate__fadeInUp">Exoneración de aportes parafiscales.</h2>
+                            <h3 class="titulo animate__animated animate__fadeInUp">RÉGIMEN ESPECIAL PARA LOS
+                                TRABAJADORES DE LA CONSTRUCCIÓN</h3>
+                            <p class="animate__animated animate__fadeInLeft"
+                                style=" text-align: justify; font-size: 18px; padding: 2%">
+                                Los intereses de las cesantías, se pagan en dinero y directamente al trabajador, al
+                                igual que los intereses del 12% anual sobre los saldos que al 31 de diciembre de cada
+                                año.
+                                Art. 230 del CST: Todo empleador que habitualmente ocupe a su servicio más de un (1)
+                                empleado permanente (cuya remuneración mensual sea hasta dos (2) veces el salario mínimo
+                                más alto vigente), deberá suministrar cada cuatro (4) meses, de forma gratuita, un (1)
+                                par de zapatos y un (1) vestido de labor al trabajador.
+                                Entrega de calzado y vestido, en fechas: (Artículo 232 del Código Sustantivo del
+                                Trabajo)
+                                Tiene derecho a esta prestación el trabajador que en las fechas de entrega de calzado y
+                                vestido haya cumplido más de tres (3) meses al servicio del empleador.
+                                <a href="https://www.misabogados.com.co/blog/que-es-la-obligacion-de-calzado-y-vestido" target="_blank"
+                                    style="word-wrap: break-word; overflow-wrap: break-word; color: blue;">https://www.misabogados.com.co/blog/que-es-la-obligacion-de-calzado-y-vestido</a>
+                            </p>
+                            <div class="col-md-4 animate__animated animate__zoomIn" style=" text-align:center;">
+                                <img src="assets/dist/images/dotacion.jpg" alt="Dotación"
+                                    style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;">
+                            </div>
+                        </div>
+
+                        <!-- diapositiva 13 -->
+                        <div id="con_mod_2_13" style="display:none;">
+                            <h2 class="animate__animated animate__fadeInUp">Exoneración de aportes parafiscales.</h2>
+                            <h3 class="titulo animate__animated animate__fadeInUp">RÉGIMEN ESPECIAL PARA LOS
+                                TRABAJADORES DE LA CONSTRUCCIÓN</h3>
+                            <p class="animate__animated animate__fadeInRight"
+                                style=" text-align: justify; font-size: 18px; padding: 2%">
+                                En cuanto a las vacaciones, el descanso remunerado de quince (15) días hábiles y
+                                consecutivos por cada año de servicios y proporcionalmente por fracciones de año, se
+                                causa cuando se ha servido cuando menos un mes.
+                                Por ejemplo, por (5) cinco meses de servicios con un jornal de $30.000 se paga por
+                                vacaciones $187.500, que se deducen a través de una regla de tres, así:
+                                Si por 360 días se causan 15 días de vacaciones, ¿cuántos días de vacaciones X, se
+                                causarían por 150?
+                                X = (150 x 15)/360 = 6.25 días
+                                Días de vacaciones 6.25 x $30.000 = $187.500
+                            </p>
+                            <div class="col-md-4 animate__animated animate__fadeInDown" style=" text-align:center;">
+                                <img src="assets/dist/images/ing.jpg" alt="Imagen de Ingeniero"
+                                    style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;">
+                            </div>
+                        </div>
+
+                        <!-- diapositiva 14 -->
+                        <div id="con_mod_2_14" style="display:none;">
+                            <h2 class="animate__animated animate__fadeInUp">Exoneración de aportes parafiscales.</h2>
+                            <h3 class="titulo animate__animated animate__fadeInUp">RÉGIMEN ESPECIAL PARA LOS
+                                TRABAJADORES DE LA CONSTRUCCIÓN</h3>
+                            <p class="animate__animated animate__slideInLeft"
+                                style=" text-align: justify; font-size: 18px; padding: 2%">
+                                <strong>Seguridad social</strong> La afiliación al régimen de seguridad social es
+                                obligatoria y mediante el pago conjunto de los aportes, se recibe la protección común a
+                                todos los afiliados.
+                                En los lugares donde no existan entidades de seguridad social es obligatorio brindar la
+                                asistencia médica, quirúrgica y hospitalaria por enfermedad no profesional que se
+                                requiera durante la ejecución del contrato con un límite de tres (3) meses, además del
+                                auxilio monetario por incapacidad laboral temporal hasta por 180 días.
+                            </p>
+                            <div class="col-md-4 animate__animated animate__fadeInUp" style=" text-align:center;">
+                                <img src="assets/dist/images/seguridad.jpg" alt="Seguridad social"
+                                    style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;">
+                            </div>
+                        </div>
+
+                        <!-- diapositiva 15 -->
+                        <div id="con_mod_2_15" style="display:none;">
+                            <h2 class="animate__animated animate__fadeInUp">¡Felicidades!</h2>
+                            <h3 class="titulo animate__animated animate__fadeInUp">¡Has completado este módulo!</h3>
+                            <p class="animate__animated animate__fadeInLeft"
+                                style=" text-align: justify; font-size: 18px; padding: 2%">
+                                <strong>¡Gran trabajo!</strong> Has dado un paso importante en tu aprendizaje. Este
+                                logro es un reflejo de tu dedicación y esfuerzo. Continúa avanzando y sigue alcanzando
+                                tus metas. Recuerda que cada paso que das te lleva más cerca de tus sueños. ¡El éxito
+                                está a tu alcance!
+                            </p>
+                            <div class="col-md-4 animate__animated animate__zoomIn" style=" text-align:center;">
+                                <img src="assets/dist/images/chulo.jpg" alt="Felicidades"
+                                    style="width: 100%; max-width: 300px; height: auto; border-radius: 5px;">
+                            </div>
+                        </div>
+
+
+                    </div>
+
+                    <!-- Botones de navegación -->
+                    <div class="nav-buttons">
+                        <button id="modulo1" class="nav-button next" onclick="iniciarModulo('module_1',3)">Modulo
+                            1</button>
+                        <button id="atras2" class="nav-button back" onclick="cambiarDiapositiva2('module_2', -1)"
+                            style="display:none;">Anterior</button>
+                        <button id="siguente2" class="nav-button next"
+                            onclick="cambiarDiapositiva2('module_2', 1)">Siguiente</button>
+                        <button id="modulo3" class="nav-button next" onclick="iniciarModulo3('module_3')"
+                            style="display:none;">Modulo 3</button>
+
+                    </div>
+                </div>
+
+
+
+
+            </div>
+        </div>
+
+    </div>
+
+
+      <!-- Modal -->
+      <div id="recursos-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="contenido-modal">
+                <div class="section">
+                    <h2 style="color:#7d1541;">DECANO DE LA ESCUELA DE INGENIEROS Y OFICIAL DE EDUCACIÓN SUPERIOR</h2>
+                    <div style="display: flex; align-items: center;" class="section_modal">
+                        <img class="imgmod" src="assets/dist/images/MayorJudyAndreaVaquiro.PNG"
+                        alt="Imagen Descriptiva" style="cursor: pointer; width: 80%; max-width: 300px;"
+                        id="imagen-video-1">
+                        <div class="txtmod">
+                            <h3 style="margin-left: 20px;">MY Judy Andrea Vaquiro Horta</h3>
+                            <p style="margin-left: 20px;">
+                                En la Escuela de Ingenieros, nuestro propósito es formar profesionales de alto
+                                rendimiento
+                                en ingeniería civil, con una sólida base académica, ética y técnica que les permita
+                                enfrentar
+                                y resolver los desafíos que se les presenten. Desde la dirección de esta escuela, me he
+                                enfocado
+                                en construir un modelo educativo integral que garantice tanto el desarrollo de
+                                habilidades técnicas
+                                como el fortalecimiento de valores.
+                            </p>
+                        </div>
+                    
+                    </div>
+                </div>
+                <div class="section" style="margin-top: 20px;">
+                    <h2 style="color: #7d1541;">ASESOR DE COMANDO DE LA ESCUELA DE INGENIEROS MILITARES</h2>
+                    <div style="display: flex; align-items: center;" class="section_modal">
+                        <img class="imgmod" src="assets/dist/images/SM.GERARDOVELASCO.PNG" alt="Otra Imagen"
+                        style="cursor: pointer; width: 80%; max-width: 300px;" id="imagen-video-2">
+                        <div class="txtmod">
+                            <h3 style="margin-left: 20px;">SM Gerardo Velasco Molano</h3>
+                            <p style="margin-left: 20px;">
+                                Mi rol como Asesor de Comando implica ser la voz de los Suboficiales y Soldados, y
+                                asegurar
+                                que sus necesidades y aspiraciones sean escuchadas y atendidas. A través de mis
+                                funciones,
+                                busco construir un ambiente de respeto, profesionalismo y apoyo, en sintonía con los
+                                objetivos
+                                de nuestro Ejército Nacional.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="section" style="margin-top: 20px;">
+                    <h2 style="color: #7d1541;">DIRECTOR DE LA ESCUELA DE INGENIEROS MILITARES</h2>
+                    <div style="display: flex; align-items: center;" class="section_modal">
+                        <img class="imgmod" src="assets/dist/images/CoronelIBanez.PNG" alt="Otra Imagen"
+                        style="cursor: pointer; width: 80%; max-width: 300px;" id="imagen-video-3">
+                        <div class="txtmod">
+                            <h3 style="margin-left: 20px;">TC Norbey Roberto Ibáñez Rodríguez</h3>
+                            <p style="margin-left: 20px;">
+                                Como director, mi propósito es orientar todos los esfuerzos de nuestra unidad conforme a
+                                las estrategias de formación de la Escuela, asegurando que cada proceso y acción
+                                contribuya al cumplimiento de los objetivos institucionales. En la Escuela de Ingenieros
+                                Militares, trabajamos con firmeza y dedicación para garantizar el desarrollo profesional
+                                y operativo de nuestro personal
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="section" style="margin-top: 20px;">
+                    <h2 style="color: #7d1541;">SECRETARIO ACADÉMICO</h2>
+                    <div style="display: flex; align-items: center;" class="section_modal">
+                        <img class="imgmod" src="assets/dist/images/TenienteUpegui.PNG" alt="Otra Imagen"
+                        style="cursor: pointer; width: 80%; max-width: 300px;" id="imagen-video-4">
+                        <div class="txtmod">
+                            <h3 style="margin-left: 20px;">TE Geider Johann Upegui</h3>
+                            <p style="margin-left: 20px;">
+                                Como notario designado por el Consejo Académico y cuyo nombramiento debe ser notificado
+                                al ICFES, mi propósito es asegurar la correcta validación de certificados de estudio,
+                                diplomas y constancias, manteniendo al día la base de datos académica y documental de
+                                nuestra institución
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="section" style="margin-top: 20px;">
+                    <h2 style="color: #7d1541;">DIRECTORA DEL PROGRAMA DE INGENIERÍA CIVIL A DISTANCIA</h2>
+                    <div style="display: flex; align-items: center;" class="section_modal">
+                        <img class="imgmod" src="assets/dist/images/DraLucelly.PNG" alt="Otra Imagen"
+                        style="cursor: pointer; width: 80%; max-width: 300px;" id="imagen-video-5">
+                        <div class="txtmod">
+                            <h3 style="margin-left: 20px;">Dra Lucelly Elvira Cuadro Benavides</h3>
+                            <p style="margin-left: 20px;">
+                                Mi propósito como directora de este programa es liderar un modelo académico que combine
+                                excelencia en la enseñanza y pertinencia en el ámbito profesional. Nuestra misión es
+                                proporcionar una formación de calidad que prepare a los estudiantes para enfrentar los
+                                desafíos de la ingeniería civil en contextos tanto militares como civiles, siempre
+                                adaptándonos a los avances tecnológicos y las necesidades del mercado
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="video-modal" class="modal" style="display: none;">
+        <div class="modal-content" style="width: 100%; max-width: 665px;">
+            <span class="close-video">&times;</span>
+            <video id="video-player" controls style="width: 100%;">
+                <source id="video-source" src="" type="video/mp4">
+                Tu navegador no soporta la reproducción de video.
+            </video>
+        </div>
+    </div>
+
+    <script>
+        // Elementos de la modal y videos
+        const videoModal = document.getElementById('video-modal');
+        const videoPlayer = document.getElementById('video-player');
+        const closeVideo = document.querySelector('.close-video');
+
+    // Rutas de los videos
+    const videos = {
+            'imagen-video-1': 'assets/dist/images/MayorJudyAndreaVaquiro.mp4',
+            'imagen-video-2': 'assets/dist/images/SM.GERARDOVELASCO.mp4',
+            'imagen-video-3': 'assets/dist/images/CoronelIBanez.mp4',
+            'imagen-video-4': 'assets/dist/images/TenienteUpegui.mp4',
+            'imagen-video-5': 'assets/dist/images/DraLucelly.mp4',
+
+        };
+
+        // Abrir modal de video correspondiente
+        document.querySelectorAll('img[id^="imagen-video"]').forEach(img => {
+            img.addEventListener('click', () => {
+                const videoSrc = videos[img.id];
+                if (videoSrc) {
+                    videoPlayer.src = videoSrc;
+                    videoPlayer.play();
+                    videoModal.style.display = 'block';
+                }
+            });
+        });
+
+        // Cerrar modal y pausar video
+        closeVideo.addEventListener('click', () => {
+            videoModal.style.display = 'none';
+            videoPlayer.pause();
+            videoPlayer.currentTime = 0;
+        });
+
+        // Cerrar modal cuando se hace clic fuera del contenido
+        window.addEventListener('click', (event) => {
+            if (event.target === videoModal) {
+                videoModal.style.display = 'none';
+                videoPlayer.pause();
+                videoPlayer.currentTime = 0;
+            }
+        });
+    </script>
+     <footer>
+
+    <div class="footer-content">
+            <div class="audio-player">
+                <audio id="audio_intro" src="assets/dist/audios/intro.mp3"></audio>
+                <audio id="audio" src="assets/dist/audios/con_mod_1_1.mp3"></audio>
+
+                <!-- Botón con play/pausa y control de velocidad adentro -->
+                <button id="btn_intro">
+                    <span class="button-text">Introducción</span>
+                    <i class="fas fa-play"></i>
+
+                    <!-- Mini botón de velocidad -->
+                    <span id="btn_speed" class="speed-control">1x</span>
+                </button>
+
+
+                <button id="play-pause-btn">
+                    <span class="button-text">Iniciar Audio</span>
+                    <i class="fas fa-play"></i>
+                    <!-- Mini botón velocidad -->
+                    <span id="btn_speed_player" class="speed-control">1x</span>
+                </button>
+
+            </div>
+        </div>
+    
+    
+        <div class="footer-content" data-step="6" data-intro="O puedes vistarnos en nuestras redes sociales">
+            <a href="https://facebook.com" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com" target="_blank" class="social-icon"><i class="fab fa-twitter"></i></a>
+            <a href="https://instagram.com" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="https://linkedin.com" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://spotify.com" target="_blank" class="social-icon"><i class="fab fa-spotify"></i></a>
+            <a href="https://tiktok.com" target="_blank" class="social-icon"><i class="fab fa-tiktok"></i></a>
+        </div>
+    </footer>
+    <script>
+        // Obtener el modal
+        var modal = document.getElementById("recursos-modal");
+
+        // Obtener el botón que abre el modal
+        var btn = document.getElementById("recursos-btn");
+
+        // Obtener el elemento <span> que cierra la modal
+        var span = document.getElementsByClassName("close")[0];
+
+        // Cuando el usuario hace clic en el botón, abrir la modal
+        btn.onclick = function () {
+            modal.style.display = "block";
+        }
+
+        // Cuando el usuario hace clic en <span> (x), cerrar la modal
+        span.onclick = function () {
+            modal.style.display = "none";
+        }
+
+        // Cuando el usuario hace clic en cualquier parte fuera de la modal, cerrarla
+        window.onclick = function (event) {
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+ <script src="https://cdn.jsdelivr.net/npm/intro.js/minified/intro.min.js"></script>
+ <script src="app.js"></script>
+ <script src="SCORM_API_wrapper.js"></script>
+ <script src="scorm.js"></script>
+</body>
+
+</html>
